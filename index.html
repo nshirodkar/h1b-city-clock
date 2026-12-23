@@ -180,7 +180,8 @@ footer p{max-width:60ch;margin:0}
       <h1>A city where your visa is a detail, not a dealbreaker.</h1>
       <p class="lede">We are building H1B City to help international students and graduates show their skills and work dates up front, and meet employers who are open to sponsorship. Our first tool, the OPT clock, is free and ready now.</p>
       <div class="ctas">
-        <a class="btn p" href="/clock/">Try the free OPT clock</a>
+        <a class="btn p" href="/join/">Join the free job test</a>
+        <a class="btn s" href="/clock/">Try the free OPT clock</a>
         <a class="btn s" href="#students">See what is planned</a>
       </div>
       <div class="trust"><span>Free OPT clock, live now</span><span>Student profiles, in progress</span><span>Starting in the US</span></div>
@@ -291,6 +292,14 @@ footer p{max-width:60ch;margin:0}
   </div>
 </section>
 
+<section class="band" id="job-test">
+  <div class="wrap">
+    <h2>Help us test it.</h2>
+    <p class="lede">Tell us what work you are looking for. If an employer has a role that fits, we email you first and share your details only if you say yes. It is free and open to everyone 18 or older.</p>
+    <p><a class="btn p" href="/join/">Fill in the 3-minute form</a></p>
+  </div>
+</section>
+
 <section class="band dist" id="districts">
   <div class="wrap">
     <h2>Six districts we are planning.</h2>
@@ -358,8 +367,9 @@ footer p{max-width:60ch;margin:0}
       <p>Being built in the USA.</p>
     </div>
     <p>H1B City is an independent project. It is not a government agency, does not provide legal advice and is not affiliated with USCIS or the US Department of Labor. Immigration questions belong with a licensed attorney.</p>
+    
   </div>
-<div class="wrap"><p>This site has no sign-up, tracking or cookies. GitHub hosts it and Google serves the home page fonts, so both may see your IP address.</p></div></footer>
+<div class="wrap"><p>This site has no tracking or cookies. GitHub hosts it and Google serves the home page fonts, so both may see your IP address.</p></div></footer>
 
 <script>
 {
@@ -394,6 +404,7 @@ const $=id=>document.getElementById(id);
 // steps
 const S=[['Now','Use the free OPT clock.'],['Next','We talk with students and employers.'],['Then','Student profiles open.'],['After that','Checked employers join.'],['Goal','More interviews, fewer silent rejections.']];
 $('steps').innerHTML=S.map(([t,d])=>`<div class="step"><b>${t}</b><p>${d}</p></div>`).join('');
+
 
 
 }
