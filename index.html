@@ -179,13 +179,13 @@ footer p{max-width:60ch;margin:0}
   <div class="wrap hero">
     <div>
       <h1>A city where your visa is a detail, not a dealbreaker.</h1>
-      <p class="lede">We are building H1B City to help international students and graduates show their skills and work dates up front, and meet employers who are open to sponsorship. Our first tool, the OPT clock, is free and ready now.</p>
+      <p class="lede">We are building H1B City to help international students and graduates show their skills and work dates up front, and meet employers who are open to sponsorship. The OPT clock and all six districts are free and open now.</p>
       <div class="ctas">
         <a class="btn p" href="/join/">Join the free job test</a>
         <a class="btn s" href="/hire/">Employers: send a role</a>
         <a class="btn s" href="/clock/">Try the free OPT clock</a>
       </div>
-      <div class="trust"><span>Free OPT clock, live now</span><span>Student profiles, in progress</span><span>Starting in the US</span></div>
+      <div class="trust"><span>Free OPT clock, live now</span><span>Six free districts, open now</span><span>Starting in the US</span></div>
     </div>
     <div>
     <div class="scene">
@@ -314,8 +314,8 @@ footer p{max-width:60ch;margin:0}
 
 <section class="band dist" id="districts">
   <div class="wrap">
-    <h2>Six districts. One is open.</h2>
-    <p class="lede">Global Gate is open now. The others are still ideas, and we will build them in the order students and employers need them.</p>
+    <h2>Six districts, all open.</h2>
+    <p class="lede">Every one is free to use, with no account. Tell us what is missing.</p>
     <div class="dgrid" id="dgrid"></div>
   </div>
 </section>
@@ -325,14 +325,14 @@ footer p{max-width:60ch;margin:0}
 <section class="band dist" id="students">
   <div class="wrap two">
     <div class="who">
-      <h2>What we plan for students</h2>
+      <h2>For students</h2>
       <p class="lede">One free profile, so the right employers can find you.</p>
       <ul class="check">
-        <li>Skills and work dates in one clear profile</li>
-        <li><a href="/clock/">An OPT unemployment clock</a>, live now</li>
-        <li>Matches with employers that have filed for H-1B workers before</li>
-        <li>A Plan B that is not failure: Canada, Germany, UAE, remote and India roles</li>
-        <li>Loan repayment planner in rupees and dollars</li>
+        <li><a href="/tower/">A one-page profile</a> with your skills and work dates</li>
+        <li><a href="/clock/">An OPT unemployment clock</a></li>
+        <li><a href="/sponsors/">A search of employers</a> that filed for H-1B workers in 2026</li>
+        <li>A Plan B that is not failure: <a href="/global/">Canada, Germany, UAE and India</a>, or <a href="/harbor/">remote work</a></li>
+        <li><a href="/loan/">A loan planner</a> in rupees and dollars</li>
       </ul>
     </div>
     <div class="who">
@@ -402,19 +402,19 @@ const art={
  desk:'<rect width="400" height="110" fill="#10282b"/><rect x="110" y="20" width="180" height="70" rx="10" fill="#fffaf2"/><rect x="126" y="36" width="70" height="8" fill="#0d4f57"/><rect x="126" y="54" width="148" height="10" rx="5" fill="#d7efec"/><rect x="126" y="54" width="90" height="10" rx="5" fill="#ffb627"/><text x="274" y="46" text-anchor="end" font-family="Inter" font-weight="700" font-size="14" fill="#e0336f">₹ / $</text>'
 };
 const D=[
- ['tower','Talent Tower','Your living profile: degree, skills, projects, visa status and OPT dates, verified once and shown everywhere.'],
- ['street','Sponsor Street','Employers with a public record of sponsoring visas, ranked by real filings rather than promises.'],
- ['harbor','Remote Harbor','US and global companies hiring remotely through employer-of-record partners, so a visa gap does not stop a career.'],
+ ['tower','Talent Tower','Build a one-page profile with your skills, projects and work dates. Share it as a link or a PDF.','/tower/'],
+ ['street','Sponsor Street','Search thousands of employers by their real 2026 H-1B filings, not by promises.','/sponsors/'],
+ ['harbor','Remote Harbor','Work for a company in another country. Check shared hours, contracts and the questions to ask.','/harbor/'],
  ['gate','Global Gate','Clear paths to Canada, Germany, the UAE and top Indian tech centres when the US door is slow to open.','/global/'],
- ['garden','Wellness Garden','Peer circles, mentors and counsellors who understand the pressure of the visa clock and the family loan.'],
- ['desk','Loan Desk','A repayment planner in rupees and dollars, plus vetted refinancing and legal partners.']
+ ['garden','Wellness Garden','Free helplines, a breathing exercise, words for a hard call home, and a plan for a circle of friends.','/garden/'],
+ ['desk','Loan Desk','Plan your education loan in rupees and dollars, and see what an extra payment saves.','/loan/']
 ];
-document.getElementById('dgrid').innerHTML=D.map(([k,t,d,u])=>`<article class="d"><svg viewBox="0 0 400 110" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${art[k]}</svg><div><h3>${t}</h3><p>${d}</p>${u?`<p><a class="btn p" href="${u}">Open now</a></p>`:''}</div></article>`).join('');
+document.getElementById('dgrid').innerHTML=D.map(([k,t,d,u])=>`<article class="d"><svg viewBox="0 0 400 110" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${art[k]}</svg><div><h3>${t}</h3><p>${d}</p>${u?`<p><a class="btn p" href="${u}">Open ${t}</a></p>`:''}</div></article>`).join('');
 
 const $=id=>document.getElementById(id);
 
 // steps
-const S=[['Now','Use the free OPT clock.'],['Next','We talk with students and employers.'],['Then','Student profiles open.'],['After that','Checked employers join.'],['Goal','More interviews, fewer silent rejections.']];
+const S=[['Now','Use the clock and the six districts.'],['Next','We talk with students and employers.'],['Then','We match people and roles by hand.'],['After that','Checked employers join.'],['Goal','More interviews, fewer silent rejections.']];
 $('steps').innerHTML=S.map(([t,d])=>`<div class="step"><b>${t}</b><p>${d}</p></div>`).join('');
 
 
